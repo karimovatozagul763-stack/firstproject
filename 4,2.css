@@ -1,0 +1,19 @@
+body{
+    background-color: black;
+}
+    .bax{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-image:  conic-gradient(green 0% 33,5%, white 33,5% 34%, blue 34% 47,5% 48%, white 48% 48,5%,
+     rgb(135, 66, 5) 48,5% 68,5%, white 68,5% 70%, rgb(146, 143, 143) 70% 70,5%,
+      white 70,5% 71%, rgb(237, 200, 16) 71% 93,5%, rgb(252, 249, 249) 93,5% 94%, rgb(62, 62, 119) 94%);
+}
+.about{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-image:  conic-gradient(green 0% 4%, white 4,5% 5%, blue 5% 31,5%, white 31,5% 32%,
+     rgb(135, 66, 5) 32% 44%, white 44% 44,5%, rgb(146, 143, 143) 44,5% 63,5%,
+     white 63,5% 64%, rgb(237, 200, 16) 64% 93,5%, rgb(246, 246, 246) 93,5% 94%, rgb(62, 62, 119) 94%);
+}

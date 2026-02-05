@@ -1,0 +1,30 @@
+body{
+    background-image: linear-gradient(135deg, rgb(4, 185, 137) 0% 32%, white 32%);
+    height: 100vh;
+}
+div{
+   width: 400px; 
+}    
+.app{
+    color: aliceblue;
+    margin: 30px 60px;
+}
+.app1{
+margin: 40px 700px 30px;
+margin-bottom: 20px;
+}
+.button{
+    padding: 10px 40px;
+    border-radius: 20px;
+}
+.abc{
+    background-color:  rgb(4, 185, 137);
+    color: aliceblue;
+}
+.abcd{
+    color: aqua;
+}
+p{
+
+    color: aqua;
+}

@@ -1,0 +1,43 @@
+body{
+    background-color: red;
+}
+table{
+    background-color: white;
+    color: white;
+    border-collapse: collapse;
+    width: 800px;
+    margin: 0 auto;
+}
+th{
+    text-align: start;
+}
+tr,td {
+     padding: 10px;
+     
+}
+tr:nth-child(even){
+    background-color: rgb(217, 215, 215);
+}
+tr:hover{
+    background-color: rgb(148, 149, 148);
+    color: white;
+    
+}
+.ab{
+    background-color: rgba(1, 6, 113, 0.982);
+}
+.abc{
+    background-color: rgb(0, 157, 255);
+}
+.abcd{
+    background-color: rgb(93, 4, 153);
+}
+.bab{
+    background-color: red;
+}
+.agg{
+    background-color: rgb(30, 224, 101);
+}
+.abb{
+    background-color: rgb(247, 128, 2);
+}

@@ -1,0 +1,28 @@
+body{
+    background-image: url("https://cdn.pixabay.com/index/2025/11/13/07-11-12-38_640.jpg");
+    background-attachment: fixed;
+    background-position: top;
+    background-size: cover;
+    background-repeat:no-repeat;
+}
+div{
+    border: 1px solid;
+    width: 400px;
+    height: 30px;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 0px 500px;
+    color: white;
+}
+input{
+    border: none;
+    width: 180px; 
+}
+h1{
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    color: white;
+    margin-top: 200px;
+    
+}

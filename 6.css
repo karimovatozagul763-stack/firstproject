@@ -1,0 +1,41 @@
+body{
+height: 100vh;
+}
+div{
+    display: inline-block;
+    width: 40%;
+    padding: 40px;
+}
+h1{
+color: hsl(359.06deg 62.14% 59.61%);
+display: block;
+margin: 10px;
+}
+label{
+    color: gray;
+    width: 280px;
+    display: block;
+    margin: 10px;
+}
+input{
+padding: 8px 15px ;
+ border-radius: 10px;
+ display: block;
+ border: 1px solid gray;
+ margin-bottom: 10px;
+}
+button{
+    border: none;
+    border-radius: 5px;
+    padding:10px 20px ;
+    margin-bottom: 10px;
+}
+.abc{
+    background-color: hsl(359.06deg 62.14% 59.61%);
+}
+img{
+    display: inline-block;
+    width: 400px;
+    height: 400px;
+    margin: 1px 30px;
+}

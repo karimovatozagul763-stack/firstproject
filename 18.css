@@ -1,0 +1,35 @@
+body{
+    background-image: url(https://mycenter.uz/_next/static/media/homeBg.0badecb8.png);
+    background-size: cover;
+}
+a{
+    text-decoration: none;
+    color: black; 
+}
+li{
+    list-style-type: none;
+    float: left;
+    margin: 1opx;
+}
+.wrapper_0{
+    border: 1px solid;
+    border: none;
+    padding: 7px 15px;
+    float: left;
+    display: block;
+}
+.wrapper_1{
+    border: 1px solid;
+    border: none;
+    border-radius: 5px;
+    padding: 7px 15px;
+    background-color: #03bd52;
+    color: white;
+}
+.cantiner{
+    
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+
+}

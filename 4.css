@@ -1,0 +1,4 @@
+body {
+    background-image: linear-gradient(red 1% 50%, white 50%,  black 50%);
+    height: 10vh;
+} 

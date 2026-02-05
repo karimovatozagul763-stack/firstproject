@@ -1,0 +1,10 @@
+
+div{
+   border: 2px solid;
+   max-width: calc(1000px -  50px - 3,2px);
+   height: 60px;
+   padding: 25px ;
+}
+input{
+    border: none;
+}

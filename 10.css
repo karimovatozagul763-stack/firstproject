@@ -1,0 +1,9 @@
+li{
+    list-style: outside decimal;
+    background-color: rgb(249, 249, 249);
+   width: 100px;
+}
+ol{
+    background-color: brown;
+    width: 120px;
+}

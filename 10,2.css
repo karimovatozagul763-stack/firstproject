@@ -1,0 +1,27 @@
+body{
+    background-image: linear-gradient( red, rgb(47, 6, 98));
+    height: 100vh;
+    width: 600px
+}
+div{
+ background-image: linear-gradient(rgb(5, 128, 50), rgb(59, 219, 139));
+
+}
+p{
+    color: white;
+    padding: 20px 70px ;
+}
+table{
+width: 500px;
+color: white;
+margin: 5px 40px 30px;
+}
+th,td{
+    padding: 10px;
+    text-align: start;
+}
+tr:hover{
+    background-color: rgb(123, 197, 156);
+    color: white;
+
+}

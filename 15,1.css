@@ -1,0 +1,17 @@
+ul{
+    background-color: #333333;
+    color: white;
+    margin: 20px;
+}
+li{
+    list-style-type: none;
+    float: left;
+   
+}
+a{
+    text-decoration: none;
+   color: white;
+}
+li:hover{
+    background-color: black;
+}

@@ -1,0 +1,28 @@
+.box{
+    width: 200px;
+    height: 20px;
+   border: 10px solid black;
+   border-top-color: green ;
+   background-color: rgb(133, 106, 86);
+}
+.buttun{
+    width: 200px;
+    height: 20px;
+   border: 10px solid black;
+   border-bottom-color:red ;
+ background-color: rgb(116, 90, 71);
+}
+.agg{
+    width: 200px;
+    height: 20px;
+   border: 10px solid black;
+   border-left-color:rgb(8, 66, 44);
+   background-color: rgb(111, 86, 69);
+}
+.about{
+    width: 200px;
+    height: 20px;
+   border: 10px solid black;
+   border-right-color:rgb(148, 239, 12) ;
+   background-color: rgb(133, 97, 71);
+}

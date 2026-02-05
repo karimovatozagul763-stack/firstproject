@@ -1,0 +1,41 @@
+
+body{
+    background-color: azure;
+}
+div{
+    background-color:hwb(0 100% 0%);
+    width: 320px;
+    border-radius: 15px;
+    position: relative;
+    border: o auto;
+    margin: 200px 500px;
+    
+}
+h1{
+    padding: 10px;
+}
+p{
+    padding: 10px;
+}
+.agg{
+    position: absolute;
+    background-color: red;
+    color: rgb(255, 255, 255);
+     border-radius: 10px;
+     border: none;
+     padding: 5px;
+     top: -10px;
+     left: 270px;
+}
+.about{
+    position: absolute;
+    bottom: -10px;
+    left: 120px;
+    border-radius: 10px;
+}
+img{
+border-top-left-radius: 10px;
+border-top-right-radius: 10px;
+    width: 320px;
+    height: 180px;
+}

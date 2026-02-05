@@ -1,0 +1,24 @@
+body{
+background: url("https://i.pinimg.com/originals/16/e8/63/16e8638d1fdf76b782aae366a28c0299.jpg");
+height: 100vh;
+
+}
+.div1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border: 1px solid;
+    backdrop-filter: blur(20px);
+    background-size: contain;
+    background-position: center;
+    box-shadow: 0 0 5px ;
+    width: 600px;
+    height: 800px;
+    text-align: center;
+}
+.div2{
+    border: 1px sold;
+}
+.div3{
+    
+}

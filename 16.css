@@ -1,0 +1,21 @@
+.wrapper_n1{
+    display: flex;
+    justify-self: start;
+    float: left;
+} 
+.wrapper_n2{
+    display: flex;
+    justify-content: left;
+
+} 
+.wrapper_n1 > a{
+    text-decoration: none ;
+}
+.wrapper_n1 > li{
+list-style-type: none;
+}
+.wrapper_n1 > img{
+    width: 30px;
+    height: 30px;
+    float: left;
+}

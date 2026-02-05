@@ -1,0 +1,12 @@
+table{
+    width: 330px;
+    height: 200px;
+    border: 3px solid seagreen;
+    border-radius: 10%;
+}
+td{
+    border-style: solid;
+    border-radius: 50%;
+    text-align: center;
+    background-color: rgb(80, 180, 80);
+}

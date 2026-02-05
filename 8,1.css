@@ -1,0 +1,26 @@
+.umum{
+background-image: linear-gradient(rgb(107, 13, 121) 0 20px, white 20px,);
+}
+.ex1{
+
+    
+}
+.ex2{
+    border: 1px solid;
+
+}
+h1{
+    text-align: center;
+    text-decoration-line: underline ;
+    text-decoration-style: wavy;
+    text-decoration-color: yellow;
+
+}
+p{
+    text-align:center;
+}
+h2{
+    text-align: center;
+    text-decoration-line: overline;
+    text-decoration-color: red;
+}
